@@ -84,4 +84,4 @@ python src/[main-script].py
 ## 👤 Author
 **Keshav Sarmoria**
 Informatics Systems student, Vytautas Magnus University
-GitHub: [@your-username](https://github.com/your-username)
+GitHub: (https://github.com/Keshav02-rk)
