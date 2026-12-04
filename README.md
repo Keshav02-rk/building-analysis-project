@@ -64,14 +64,7 @@ source venv/bin/activate      # Windows: venv\Scripts\activate
 pip install -r requirements.txt
 ```
 
-## ▶️ Usage
-```bash
-jupyter notebook notebooks/[notebook-name].ipynb
-```
-or
-```bash
-python src/[main-script].py
-```
+
 
 ## 🚀 Future Work
 - Tune hyperparameters further
