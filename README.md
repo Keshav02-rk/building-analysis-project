@@ -36,12 +36,10 @@ A machine learning project that predicts [house prices / rental prices] using [d
 
 ## 📈 Results
 
-| Model | RMSE | MAE | R² |
-|-------|------|-----|----|
-| [Linear Regression] | [value] | [value] | [value] |
-| [Random Forest] | [value] | [value] | [value] |
+<img width="532" height="137" alt="image" src="https://github.com/user-attachments/assets/21fa9d1c-f0dd-4aa0-bd0a-271ceea9c9d7" />
 
-**Best model:** [name], because [short reason].
+
+The Random Forest model achieved the best overall performance, with a testing MAE of approximately €43,680, RMSE of approximately €83,539 and R² score of 0.7124.
 
 **Key findings:**
 - [e.g. Location and living area were the strongest predictors]
