@@ -1,6 +1,6 @@
 # 🏠 Housing Price Prediction
 
-A machine learning project that predicts [house prices / rental prices] using [dataset name]. It covers data cleaning, exploratory analysis, feature engineering, model training, and evaluation.
+A machine learning project that predicts [house prices / rental prices] . It covers data cleaning, exploratory analysis, feature engineering, model training, and evaluation.
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue)
 ![License](https://img.shields.io/badge/License-MIT-green)
